@@ -25,4 +25,4 @@ Player is able to duplicate any frame of a Firework show to a new frame at the e
 Player is able to add the firework in their main hand to the last frame on their current position
 
 **fireworkshow.highest**
-Player can specify whether the firework will launch from where it was initially added to a frame or if it will launch from the highest block above or below it.
+Player can specify whether the firework will launch. Either where you used the add command, or at the highest block in it's spawn (Be it below or above it)
